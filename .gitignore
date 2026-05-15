@@ -1,0 +1,9 @@
+build/
+*.gguf
+
+dataset/latam_cities.jsonl
+dataset/latam_cities_10000.jsonl
+dataset/latam_cities_20000.jsonl
+dataset/latam_cities_30000.jsonl
+dataset/latam_cities_40000.jsonl
+dataset/latam_cities_50000.jsonl
